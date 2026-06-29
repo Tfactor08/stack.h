@@ -15,8 +15,8 @@ int main(void)
     int itmp;
     foo ftmp;
 
-    intStack stack1 = {0};
-    fooStack stack2 = {0};
+    int_stack stack1 = {0};
+    foo_stack stack2 = {0};
 
     int_stack_push(&stack1, 69);
     int_stack_top(&stack1, &itmp);
