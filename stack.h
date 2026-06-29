@@ -6,7 +6,7 @@
     typedef struct {                \
         T buf[cap];                 \
         size_t top;                 \
-    } T##Stack;
+    } T##_stack;
 
 /* Define function with the name <type>_stack_push as follows:
  * Push value of type 'T' to the stack of the previously defined type.
