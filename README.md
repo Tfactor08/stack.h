@@ -1,6 +1,7 @@
 ## stack.h
 There are several ways to implement generic data structures in C, and this is one of them. \
-The main idea here is based on generating appropriate structs and functions for each type instead of trying to implement one set of generic structures and functions.
+The main idea here is based on generating appropriate structs and functions for each type instead of trying to implement one set of generic structures and functions. \
+Obviously, this idea can be used to implement a generic version of any data structure.
 
 ### Usage
 Copy the "stack.h" file and include where needed. An example is given in the "main.c" file. \
