@@ -1,7 +1,7 @@
 #ifndef STACK_H
 #define STACK_H
 
-/* Define struct with the name <type>Stack of 'cap' capacity, which works with type 'T' */
+/* Define struct with the name <type>_stack of 'cap' capacity, which works with type 'T' */
 #define DEFINE_STACK_STRUCT(T, cap) \
     typedef struct {                \
         T buf[cap];                 \
